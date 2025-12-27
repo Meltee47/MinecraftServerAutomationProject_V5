@@ -1,0 +1,53 @@
+# ---- Java ----
+# Ignora tutti i file compilati e log di Java
+*.class
+*.log
+*.ctxt
+
+# ---- Packages ----
+# Ignora tutti i jar (librerie esterne, build artifacts)
+*.jar
+*.war
+*.ear
+# IMPORTANTE: Se metti il server.jar nelle risorse per distribuirlo,
+# togli il commento alla riga sotto per forzare Git a vederlo:
+# !src/resources/server.jar
+
+# ---- Crash Logs ----
+hs_err_pid*
+replay_pid*
+
+# ---- IDEs (Eclipse, IntelliJ, VS Code) ----
+.project
+.classpath
+.settings/
+bin/
+*.iml
+.idea/
+out/
+.vscode/
+
+# ---- OS Trash ----
+.DS_Store
+Thumbs.db
+
+# ---- Minecraft Server Generated Files (Opzionale ma consigliato) ----
+# Non vogliamo caricare le impostazioni della tua istanza di test
+server.properties
+eula.txt
+logs/
+banned-*.json
+ops.json
+whitelist.json
+usercache.json
+
+# ---- Custom App Files (CRITICO) ----
+# 1. Cartelle temporanee e pesanti
+TempFolder/
+ServerJARLocation/
+
+# 2. Configurazioni Locali (Percorsi del tuo PC)
+config.txt
+
+# 3. SICUREZZA (Password)
+mega_secrets.properties
